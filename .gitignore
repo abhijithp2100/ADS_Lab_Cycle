@@ -1,0 +1,4 @@
+# Common local build outputs
+*.exe
+*.out
+gmon.out
